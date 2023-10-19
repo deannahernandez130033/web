@@ -54,9 +54,9 @@ const DisclaimerContent: Record<BarStatus, ReactNode> = {
     <>
       In order to minimize security risk, withdrawals using the official Base Bridge take up to{' '}
       {challengeWindow}. After your withdrawal request is proposed onchain (within an hour) you must
-      verify and complete the transaction in order to access your funds, at{' '}
+      verify and complete the transaction in order to access your funds, on{' '}
       <Link href="/transactions" className="underline">
-        bridge.base.org/transactions
+        the transactions page
       </Link>
       .
     </>
@@ -64,9 +64,9 @@ const DisclaimerContent: Record<BarStatus, ReactNode> = {
   VERIFYING: (
     <>
       In order to keep attackers from withdrawing your funds, there is a {challengeWindow} waiting
-      period until you can complete your withdrawal. Check back at{' '}
+      period until you can complete your withdrawal. Check back on{' '}
       <Link href="/transactions" className="underline">
-        bridge.base.org/transactions
+        the transactions page
       </Link>{' '}
       to complete your withdrawal.
     </>
